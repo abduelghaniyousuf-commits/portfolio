@@ -1,0 +1,98 @@
+:root{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+body{
+    background-image: url(./assets/images/bg.jpg);
+    background-clip: border-box;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-attachment:fixed;
+    background-clip: padding-box;
+    background-position: center ;
+    background-size: cover;
+    background-color: hsla(278, 89%, 28%, 0.534);
+  
+   
+}
+
+h1{
+    text-align: center;
+    text-justify: auto;
+    
+}
+.banner{
+    height: 72px;
+    background-color: cyan;
+    border-radius: 15px;
+    margin-top: 16px;
+    margin-bottom:16px ;
+}
+
+.avatar{
+   
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid cyan;
+    align-items: center;
+    margin: auto;
+}
+
+.avatar img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+.name{
+    text-align: center;
+    font-size: 1em;
+    font-weight: bold;
+    color: cyan;
+}
+
+#name{
+    color: black;
+    font-size: 2em;
+}
+
+.pokemon img{
+    width: 600px;
+    height: 400px;
+    padding: 15px;
+}
+
+.to-do{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.to-do img{
+    width: 600px;
+    height: 400px;
+    padding: 15px;
+
+}
+
+a #telegram{
+    text-decoration: none;
+    text-decoration-style: none;
+}
+
+.card{
+   background-color: aqua;
+    border-radius: 15px;
+    padding: 15px;
+    width: 60vw;
+}
+.title{
+    padding: 5px;
+    color: purple;
+    text-shadow: 1px 1px purple ;
+    tex
+}
